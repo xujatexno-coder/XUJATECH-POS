@@ -1,0 +1,5 @@
+{
+  "name": "ElectroStore Pro",
+  "description": "A comprehensive management system for electronics stores featuring inventory, sales, debt tracking, and branch management.",
+  "requestFramePermissions": []
+}
